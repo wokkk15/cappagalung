@@ -1,0 +1,144 @@
+{
+  "umkm": [
+    {
+      "nama": "Kebab Arabic",
+      "deskripsi": "Warung kebab dengan cita rasa timur tengah autentik, menyajikan kebab daging dan ayam dengan bumbu rempah khas Arab yang menggugah selera.",
+      "foto": "images/umkm/kebab-arabic.jpg"
+    },
+    {
+      "nama": "Bingsoo Senja",
+      "deskripsi": "Tempat dessert es serut khas Korea dengan berbagai topping menarik, cocok untuk bersantai di sore hari sambil menikmati sunset.",
+      "foto": "images/umkm/bingsoo-senja.jpg"
+    },
+    {
+      "nama": "Pentol Suka Suka NF",
+      "deskripsi": "Warung pentol dengan kuah kaldu yang gurih dan berbagai pilihan pentol, bakso, dan gorengan dengan harga terjangkau untuk semua kalangan.",
+      "foto": "images/umkm/pentol-suka-suka.jpg"
+    },
+    {
+      "nama": "Riyliy Taste",
+      "deskripsi": "Rumah makan dengan menu masakan Indonesia yang lezat dan bumbu yang kaya rasa, menyajikan berbagai hidangan tradisional dengan sentuhan modern.",
+      "foto": "images/umkm/riyliy-taste.jpg"
+    },
+    {
+      "nama": "Kentang Curly Altamis",
+      "deskripsi": "Spesialis kentang curly goreng crispy dengan berbagai varian rasa dan saus, cemilan favorit anak muda dengan tekstur renyah yang addictive.",
+      "foto": "images/umkm/kentang-curly-altamis.jpg"
+    },
+    {
+      "nama": "Malindo Kitchen",
+      "deskripsi": "Dapur rumahan yang menyajikan masakan fusion Malaysia-Indonesia dengan cita rasa autentik, cocok untuk makan keluarga dengan porsi yang memuaskan.",
+      "foto": "images/umkm/malindo-kitchen.jpg"
+    },
+    {
+      "nama": "Dapur 2 Putri",
+      "deskripsi": "Katering dan rumah makan yang dikelola oleh dua bersaudara, menyediakan masakan rumahan sehat dengan menu yang berganti setiap hari.",
+      "foto": "images/umkm/dapur-2-putri.jpg"
+    },
+    {
+      "nama": "Dapur Wiltob",
+      "deskripsi": "Warung makan dengan spesialisasi masakan Sulawesi Selatan, menyajikan coto, konro, dan berbagai kuliner khas Makassar dengan bumbu otentik.",
+      "foto": "images/umkm/dapur-wiltob.jpg"
+    },
+    {
+      "nama": "Warmindoku",
+      "deskripsi": "Warung mie dokter dengan kuah kaldu sapi yang kaya rasa, dilengkapi dengan daging sapi empuk dan sayuran segar untuk pengalaman kuliner yang memuaskan.",
+      "foto": "images/umkm/warmindoku.jpg"
+    },
+    {
+      "nama": "Kios Merindu",
+      "deskripsi": "Toko kelontong dan warung kopi yang menyediakan kebutuhan sehari-hari serta tempat nongkrong santai dengan kopi lokal dan jajanan tradisional.",
+      "foto": "images/umkm/kios-merindu.jpg"
+    },
+    {
+      "nama": "Kedai A2",
+      "deskripsi": "Kedai minuman dan makanan ringan dengan suasana cozy, menyediakan berbagai varian kopi, teh, dan cemilan untuk tempat berkumpul yang nyaman.",
+      "foto": "images/umkm/kedai-a2.jpg"
+    },
+    {
+      "nama": "Pentol Kuah Taichin",
+      "deskripsi": "Warung pentol dengan kuah kaldu ayam yang gurih dan pentol buatan sendiri, dilengkapi dengan berbagai pelengkap seperti tahu, bakso, dan sayuran.",
+      "foto": "images/umkm/pentol-kuah-taichin.jpg"
+    },
+    {
+      "nama": "Dapur Adinda",
+      "deskripsi": "Usaha katering rumahan yang menyediakan masakan sehat dan bergizi untuk kebutuhan acara keluarga, kantor, dan event dengan harga kompetitif.",
+      "foto": "images/umkm/dapur-adinda.jpg"
+    },
+    {
+      "nama": "Ayam Bakar Ma'wie",
+      "deskripsi": "Spesialis ayam bakar dengan bumbu rempah khas Sulawesi, dibakar dengan arang untuk menghasilkan aroma dan rasa yang khas dan menggugah selera.",
+      "foto": "images/umkm/ayam-bakar-mawie.jpg"
+    },
+    {
+      "nama": "Dapur Zaltia",
+      "deskripsi": "Rumah makan keluarga dengan menu masakan Indonesia yang beragam, mengutamakan cita rasa autentik dan pelayanan yang ramah untuk semua kalangan.",
+      "foto": "images/umkm/dapur-zaltia.jpg"
+    },
+    {
+      "nama": "Ngemil Series",
+      "deskripsi": "Toko cemilan dan snack dengan berbagai pilihan makanan ringan lokal dan impor, cocok untuk oleh-oleh atau sekedar ngemil di rumah.",
+      "foto": "images/umkm/ngemil-series.jpg"
+    },
+    {
+      "nama": "Rotibakardj",
+      "deskripsi": "Toko roti bakar dengan berbagai varian topping manis dan gurih, menggunakan roti berkualitas dan bahan-bahan segar untuk cita rasa yang optimal.",
+      "foto": "images/umkm/rotibakardj.jpg"
+    },
+    {
+      "nama": "Alfa Toast",
+      "deskripsi": "Kedai roti panggang modern dengan menu toast kreatif, menyajikan kombinasi unik antara roti berkualitas dengan topping premium yang Instagram-able.",
+      "foto": "images/umkm/alfa-toast.jpg"
+    },
+    {
+      "nama": "Angkringan Ahyu",
+      "deskripsi": "Angkringan tradisional dengan suasana lesehan yang nyaman, menyediakan nasi gudeg, sate, dan berbagai lauk pauk dengan harga terjangkau.",
+      "foto": "images/umkm/angkringan-ahyu.jpg"
+    },
+    {
+      "nama": "Es Kopi Susu",
+      "deskripsi": "Kedai minuman spesialis es kopi susu dengan berbagai varian rasa, menggunakan biji kopi lokal berkualitas dan susu segar untuk cita rasa yang sempurna.",
+      "foto": "images/umkm/es-kopi-susu.jpg"
+    },
+    {
+      "nama": "Mautea",
+      "deskripsi": "Kedai minuman boba tea dan thai tea dengan berbagai pilihan rasa dan topping, menghadirkan tren minuman kekinian dengan kualitas premium.",
+      "foto": "images/umkm/mautea.jpg"
+    },
+    {
+      "nama": "Dapur Mami",
+      "deskripsi": "Warung makan dengan menu masakan rumahan ala ibu, menyajikan berbagai hidangan tradisional dengan rasa yang autentik dan harga yang bersahabat.",
+      "foto": "images/umkm/dapur-mami.jpg"
+    },
+    {
+      "nama": "Maiyoo",
+      "deskripsi": "Kedai modern dengan konsep fusion food, menggabungkan cita rasa lokal dan internasional dalam sajian yang unik dan menarik untuk anak muda.",
+      "foto": "images/umkm/maiyoo.jpg"
+    },
+    {
+      "nama": "Kedai Hiphi",
+      "deskripsi": "Tempat nongkrong hits dengan menu minuman kekinian dan makanan ringan, suasana yang instagramable dan musik yang mendukung untuk hangout bersama teman.",
+      "foto": "images/umkm/kedai-hiphi.jpg"
+    },
+    {
+      "nama": "Meredeka 04",
+      "deskripsi": "Warung makan dengan tema kemerdekaan Indonesia, menyajikan menu masakan nusantara yang beragam dengan dekorasi bernuansa merah putih yang patriotik.",
+      "foto": "images/umkm/meredeka-04.jpg"
+    },
+    {
+      "nama": "RACOFFE",
+      "deskripsi": "Coffee shop dengan konsep modern, menyediakan berbagai jenis kopi specialty dan non-coffee drink dengan barista profesional dan suasana yang cozy.",
+      "foto": "images/umkm/racoffe.jpg"
+    },
+    {
+      "nama": "Bakmi 43",
+      "deskripsi": "Warung bakmi tradisional dengan resep turun temurun, menyajikan mie ayam, pangsit, dan bakso dengan kuah kaldu yang gurih dan mie yang kenyal.",
+      "foto": "images/umkm/bakmi-43.jpg"
+    },
+    {
+      "nama": "D'Carlos",
+      "deskripsi": "Restoran dengan menu western food dan fusion cuisine, menawarkan pengalaman fine dining dengan harga terjangkau dan pelayanan yang berkualitas.",
+      "foto": "images/umkm/d-carlos.jpg"
+    }
+  ]
+} 
